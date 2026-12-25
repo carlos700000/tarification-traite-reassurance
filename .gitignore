@@ -1,0 +1,17 @@
+# Données (à télécharger, voir data/README.md) et sorties
+data/*
+!data/README.md
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+catboost_info/
+
+# Système
+.DS_Store
+Thumbs.db
